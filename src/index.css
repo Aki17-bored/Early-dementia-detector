@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-off-white text-gray-900 font-sans;
+  }
+
+  h1 {
+    @apply text-3xl font-bold text-medical-blue;
+  }
+
+  h2 {
+    @apply text-2xl font-semibold text-medical-blue;
+  }
+
+  h3 {
+    @apply text-xl font-medium text-calming-teal;
+  }
+}
+
+.btn-primary {
+  @apply bg-medical-blue text-white px-6 py-3 rounded-lg text-lg font-medium hover:bg-opacity-90 transition-colors shadow-md;
+}
+
+.btn-secondary {
+  @apply bg-calming-teal text-white px-6 py-3 rounded-lg text-lg font-medium hover:bg-opacity-90 transition-colors shadow-md;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-lg p-6 border border-gray-100;
+}
